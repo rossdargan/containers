@@ -18,6 +18,9 @@ networks:
   shared-net:
     name: shared-net
     external: true
+  mcp:
+    name: mcp
+    external: true
   junglemcp:
     name: junglemcp
     external: true
