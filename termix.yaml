@@ -17,6 +17,15 @@ services:
       - pangolin.proxy-resources.termix.protocol=http
       - pangolin.proxy-resources.termix.targets[0].method=http
       - pangolin.proxy-resources.termix.targets[0].port=8080
+      - pangolin.proxy-resources.termix.rules[0].action=allow
+      - pangolin.proxy-resources.termix.rules[0].match=path
+      - pangolin.proxy-resources.termix.rules[0].value=/plugin-assets/*
+      - pangolin.proxy-resources.termix.rules[1].action=allow
+      - pangolin.proxy-resources.termix.rules[1].match=path
+      - pangolin.proxy-resources.termix.rules[1].value=/plugin-api/*
+      - pangolin.proxy-resources.termix.rules[2].action=allow
+      - pangolin.proxy-resources.termix.rules[2].match=path
+      - pangolin.proxy-resources.termix.rules[2].value=/plugin-ws/*      
 networks:
   default:
     name: shared-net
